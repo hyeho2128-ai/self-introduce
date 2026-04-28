@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HYESUN Planet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Noto+Sans+KR:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./planet.css" />
+  </head>
+  <body>
+    <main class="planet-stage" aria-label="HYESUN planet introduction">
+      <header class="planet-nav">
+        <a href="./index.html" class="logo">HYESUN</a>
+        <nav aria-label="profile links">
+          <a href="#about">ABOUT</a>
+          <a href="#skills">SKILLS</a>
+          <a href="mailto:hello@hyesun.design">LET'S TALK</a>
+        </nav>
+      </header>
+
+      <section class="hero-world" id="about">
+        <div class="cloud cloud-left" aria-hidden="true"></div>
+        <div class="cloud cloud-right" aria-hidden="true"></div>
+        <div class="cloud cloud-top" aria-hidden="true"></div>
+
+        <p class="open-label">UI/UX DESIGNER</p>
+        <h1 class="back-title">HYESUN</h1>
+        <div class="world-copy" aria-label="Everyday explorer easy maker">
+          <span class="copy-left">Everyday explorer</span>
+          <span class="copy-right">easy maker</span>
+        </div>
+
+        <div class="planet" aria-label="green planet">
+          <span class="flower f1"></span>
+          <span class="flower f2"></span>
+          <span class="flower f3"></span>
+          <span class="flower f4"></span>
+          <span class="flower f5"></span>
+        </div>
+
+        <div class="walker-wrap" aria-label="walking character">
+          <img src="./me.png" alt="HYESUN character walking with a butterfly net" class="walker" />
+          <span class="shadow"></span>
+        </div>
+
+        <div class="orbit-layer" aria-hidden="true">
+          <img class="orb obj tent" src="./tent.png" alt="" data-depth="0.62" />
+          <img class="orb obj dog" src="./dog.png" alt="" data-depth="0.45" />
+          <img class="orb obj free" src="./free.png" alt="" data-depth="0.72" />
+          <img class="orb obj heart" src="./heart.png" alt="" data-depth="0.82" />
+          <img class="orb obj star" src="./star.png" alt="" data-depth="0.58" />
+        </div>
+
+        <div class="skill-notes" id="skills" aria-label="design skill notes">
+          <span class="note n1 orb" data-depth="0.2">[Camping]<br />curious planning</span>
+          <span class="note n2 orb" data-depth="0.34">[Figma]<br />prototype</span>
+          <span class="note n3 orb" data-depth="0.28">[Research]<br />listen first</span>
+          <span class="note n4 orb" data-depth="0.4">[System]<br />make it simple</span>
+          <span class="note n5 orb" data-depth="0.31">[Challenge]<br />try & learn</span>
+        </div>
+
+        <p class="message">
+          경험하고 도전하는 것을 좋아하는 디자이너 HYESUN입니다.<br />
+          일상을 더 쉽게 만드는 UI/UX 경험을 설계해요.
+        </p>
+      </section>
+    </main>
+    <script src="./planet.js"></script>
+  </body>
+</html>
