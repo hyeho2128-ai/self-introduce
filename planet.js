@@ -21,7 +21,7 @@ const sceneOrder = ["day", "about", "skills"];
 const walkMelody = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880, 698.46];
 
 const sceneMessages = {
-  day: "경험하고 도전하는 것을 좋아하는 디자이너 HYESUN입니다.\n일상을 더 쉽게 만드는 UI/UX 경험을 설계해요.",
+  day: "경험하고 도전하는 것을 좋아하는 디자이너 SHOWNI입니다.\n일상을 더 쉽게 만드는 UI/UX 경험을 설계해요.",
   about: "오후에는 경험을 관찰하고 이야기를 모읍니다.\n작은 불편함을 발견해 더 쉬운 흐름으로 바꿔요.",
   skills: "밤에는 아이디어를 다듬고 프로토타입을 움직입니다.\n리서치, 피그마, 디자인 시스템으로 경험을 선명하게 만들어요.",
 };
@@ -29,15 +29,15 @@ const sceneMessages = {
 const sceneCharacters = {
   day: {
     src: "./me_morning.png",
-    alt: "HYESUN morning character planning ideas with coffee and laptop",
+    alt: "SHOWNI morning character planning ideas with coffee and laptop",
   },
   about: {
     src: "./me.png",
-    alt: "HYESUN character walking with a butterfly net",
+    alt: "SHOWNI character walking with a butterfly net",
   },
   skills: {
     src: "./me_night.png",
-    alt: "HYESUN night character working on a laptop at a desk",
+    alt: "SHOWNI night character working on a laptop at a desk",
   },
 };
 
